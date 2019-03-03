@@ -1,5 +1,3 @@
-# **RSMAS Geohazards API**
-
 ## Main URL: `hazards.miami.edu/api/`
 ----
 
